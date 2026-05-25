@@ -1,0 +1,4 @@
+interface:
+  display_name: "成人華語生詞簡報"
+  short_description: "Create adult Mandarin vocabulary slide plans."
+  default_prompt: "Use $adult-mandarin-vocab-slides to create an adult Mandarin vocabulary teaching slide plan from my source vocabulary list."
